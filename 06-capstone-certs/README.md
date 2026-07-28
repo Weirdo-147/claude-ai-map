@@ -10,14 +10,14 @@
   - Case study write-up per project: problem -> constraints -> architecture -> tradeoffs -> results
   - Publish to dheerguy.fyi
 - **Certification**
-  - AWS Certified Machine Learning Engineer - Associate (MLA-C02) — see [certs.md](../certs.md)
+  - AWS Certified Machine Learning Engineer - Associate — see [certs.md](../certs.md) for which version (MLA-C01/beta MLA-C02/GA MLA-C02) actually applies by the time you get here, since that depends on AWS's rollout timing, not your effort
 - **Interview mechanics**
   - Mock system-design interviews (recorded, self-reviewed, or traded with a peer)
   - Behavioral prep tied to your actual projects — be ready to defend every architecture decision above
 
 ## Reading
 - *Machine Learning System Design Interview* — Ali Aminian & Alex Xu
-- AWS Skill Builder — official MLA-C02 exam prep path
+- AWS Skill Builder — official exam prep path (beta or GA, whichever applies — see certs.md)
 - Exponent (tryexponent.com) — ML system design mock interview practice
 
 ## Weekly Tasks
@@ -35,8 +35,8 @@
 - [ ] Do at least 2 mock interviews (recorded or with a peer — Rishi is an option)
 
 ### Week 4 — Cert + wrap
-- [ ] Finish AWS Skill Builder prep path for MLA-C02
-- [ ] Sit the AWS Certified Machine Learning Engineer - Associate exam
+- [ ] Finish whichever AWS prep path actually applies at this point (see certs.md) — don't let uncertainty about the exact exam code stall the studying itself
+- [ ] Sit the exam if the timing lines up. If it genuinely doesn't (e.g. still beta-only and you'd rather wait for GA prep material), decouple it: ship the capstone and case studies and apply to roles on schedule, sit the cert whenever the right version is actually available. A missing cert box doesn't block anything else in this plan.
 - [ ] Update resume/LinkedIn with the capstone and each project's case study
 
 ## Project 6 — The capstone
@@ -44,6 +44,6 @@ One coherent "personal MLOps platform," not six separate demos: Terraform-provis
 
 ## Definition of Done
 - [ ] Capstone repo is public, documented, and demoable end to end
-- [ ] AWS MLA-C02 exam sat (pass or not — the study is 90% of the value)
 - [ ] 5 case studies + capstone published to dheerguy.fyi
 - [ ] Resume/LinkedIn updated, applying to AI/MLOps roles
+- [ ] AWS cert exam sat, whichever version timing allowed (pass or not — the study is 90% of the value). If timing genuinely didn't allow it yet, this can slip past Month 6 without blocking the job search

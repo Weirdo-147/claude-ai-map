@@ -46,6 +46,7 @@
 - [ ] Airflow DAG: pull new post data weekly -> retrain -> log to MLflow -> compare to current champion model -> promote if better
 - [ ] GitHub Actions: test suite + image build on every push
 - [ ] Document the full pipeline in a diagram (even a hand-drawn one, photographed)
+- [ ] Start CKA prep in parallel with the above — killer.sh practice exams + a skim of the CKA curriculum. This is exam-format practice on material you already know, not new learning; budget ~3-4 hrs total across the month, not a whole extra week (see certs.md)
 
 ## Project 2 — Automate the retraining loop
 Make the Month 1 model self-updating: Airflow (on your Oracle Cloud VM) retrains weekly, only promotes a new version if it beats the current one on held-out data. GitHub Actions runs tests and builds images on every push. This is the exact thing every MLOps interview asks about.

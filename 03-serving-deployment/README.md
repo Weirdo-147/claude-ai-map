@@ -1,6 +1,6 @@
 # Month 3 — Serving & Deployment on Kubernetes
 
-**Goal:** this is where your existing K8s + Flux CD knowledge stops being "DevOps skills" and becomes "MLOps skills." Should move faster than the other months.
+**Goal:** this is where your existing K8s + Flux CD knowledge stops being "DevOps skills" and becomes "MLOps skills." Should move faster than the other months — that slack is intentional, it's where the CKA exam actually fits (see Week 1).
 
 ## Topics & Subtopics
 - **Serving patterns**
@@ -31,6 +31,7 @@
 - [ ] Stand up k3s across your Oracle Cloud VM + DigitalOcean droplet
 - [ ] Wrap the Month 2 model in a FastAPI service, containerize it
 - [ ] Deploy the raw FastAPI service to the cluster manually (no GitOps yet — feel the pain first)
+- [ ] Sit the CKA exam this week or next, per certs.md — this is the lightest-load month for you specifically, so this is where the exam slot actually fits without displacing new material
 
 ### Week 2 — KServe
 - [ ] Install KServe on the cluster
@@ -54,3 +55,4 @@ Package the model as a FastAPI service, deploy via KServe on your own k3s cluste
 - [ ] Model deployed and reachable via KServe on your own cluster
 - [ ] A model version bump is a git commit, not a manual `kubectl apply`
 - [ ] Canary rollout works and you can demo rolling back a bad version
+- [ ] CKA sat (pass or not — see certs.md)

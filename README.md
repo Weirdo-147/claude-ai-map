@@ -16,6 +16,7 @@ Generated with Claude, refined and executed by me. Git is the tracker — every 
 2. Check a box, commit. Use real commit messages (`"Week 2: MLflow self-hosted on DO droplet"`, not `"update"`).
 3. Each month's project lives in its own folder once you start building — code goes in `0X-folder/project/`, this README stays the plan.
 4. Don't skip the Definition of Done at the bottom of each month — that's the bar for moving on.
+5. **This schedule has no built-in buffer.** Every month assumes 4 clean weeks. If a week gets eaten by work or life, protect the Definition of Done over the calendar date — better to finish Month 3 in week 5 than move on with gaps. See [plan-review.md](./plan-review.md) for the full audit of where this plan was too optimistic and what got fixed.
 
 ## Progress
 
@@ -34,3 +35,4 @@ Flip a `[ ]` to `[x]` in this table when a month's Definition of Done is met.
 - [hardware.md](./hardware.md) — do you need a GPU machine, and what to buy
 - [certs.md](./certs.md) — certification path and why
 - [reading-list.md](./reading-list.md) — standing reading list, dip in throughout
+- [plan-review.md](./plan-review.md) — honest audit of this plan's gaps and what changed after review

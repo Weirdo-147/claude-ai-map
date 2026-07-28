@@ -11,17 +11,17 @@
   - Autoscaling with KEDA for bursty inference load
 - **ML/LLM security**
   - Secrets management: SOPS or Vault for model API keys/credentials
-  - Adversarial robustness basics: what adversarial examples are, why they matter
-  - Prompt injection and jailbreak defenses for your RAG/agent stack
+  - Adversarial robustness basics: what adversarial examples are and why they matter — know this at the concept level, don't sink hours into building a hands-on ART test harness (see Week 3)
+  - Prompt injection and jailbreak defenses for your RAG/agent stack — this is the actual differentiator this month, weight your hours accordingly
   - Model extraction and API abuse concerns
 - **Cost/resource optimization**
-  - Quantization (directly relevant — you're running things on 16GB RAM), distillation
+  - Quantization (directly relevant — you're running things on 16GB VRAM), distillation
   - Spot/preemptible instances, right-sizing inference pods
 
 ## Reading
 - *Terraform: Up & Running* — Yevgeniy Brikman, ch. 1-6
 - OWASP Top 10 for LLM Applications (owasp.org/www-project-top-10-for-large-language-model-applications) — directly relevant given your background
-- Adversarial Robustness Toolbox (ART) docs, for hands-on adversarial testing
+- Adversarial Robustness Toolbox (ART) docs — skim only, one tutorial notebook read-through is enough (see Week 3)
 - Hugging Face quantization docs (bitsandbytes, GGUF) — matches your hardware constraints
 
 ## Weekly Tasks
@@ -37,8 +37,8 @@
 
 ### Week 3 — Red-team prep
 - [ ] Read the full OWASP Top 10 for LLM Applications
-- [ ] Set up Adversarial Robustness Toolbox, run one basic adversarial example test
-- [ ] Design a test plan against your own Month 4 RAG/agent: prompt injection, tool-access abuse, jailbreaks
+- [ ] Skim the ART docs and read through one tutorial notebook (30-60 min, just enough to speak to it in an interview) — don't build your own adversarial-example harness, it's not where this month's leverage is
+- [ ] Design a test plan against your own Month 4 RAG/agent: prompt injection, tool-access abuse, jailbreaks — put the bulk of this week's hours here instead
 
 ### Week 4 — Execute + mitigate
 - [ ] Run the test plan against your own system, log every successful attack
@@ -47,7 +47,7 @@
 - [ ] Write a short security report (problem -> attack -> fix -> verification)
 
 ## Project 5 — Red-team your own RAG agent
-Build an adversarial test harness against the Month 4 system. Attempt prompt injection, data exfiltration via tool access, and jailbreaks; log results; implement and verify mitigations. Write it up as a short security report. Almost nobody in the entry-to-mid MLOps pool does this half — it's your single highest-leverage differentiator.
+Build an adversarial test harness against the Month 4 system. Attempt prompt injection, data exfiltration via tool access, and jailbreaks; log results; implement and verify mitigations. Write it up as a short security report. Almost nobody in the entry-to-mid MLOps pool does this half — it's your single highest-leverage differentiator, and now has the time budget to match.
 
 ## Definition of Done
 - [ ] Core infra defined in Terraform, not click-ops
